@@ -3,304 +3,316 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Roxy Zhang | AI Builder & Prompt Engineer</title>
-  <meta name="description" content="Portfolio of Roxy Zhang, AWS Certified AI Practitioner and LLM Application Developer.">
+  <title data-zh="张燕月 Roxy Zhang | AI 解决方案 / 前线部署工程师">Roxy Zhang | AI Solutions / Forward Deployed Engineer</title>
+  <meta name="description" data-zh="张燕月在 Airwallex 空中云汇开发面向销售团队的 AI 智能体。了解服务 4 个销售团队的客户线索调研与交付系统，以及架构设计、质量评估和运行数据。" content="Roxy Zhang builds production AI agents at Airwallex. Explore the design, evaluation and delivery of a lead research system serving 4 sales teams.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
   <link rel="stylesheet" href="index.css">
 </head>
-<body class="lang-zh">
+<body>
+  <input class="sr language-option" id="language-en" type="radio" name="language" value="en" autocomplete="off" checked>
+  <input class="sr language-option" id="language-switch" type="radio" name="language" value="zh" autocomplete="off">
 
   <!-- Navigation -->
-  <nav>
+  <nav aria-label="Main">
     <div class="nav-inner">
-      <div class="nav-logo">ROXY ZHANG</div>
+      <a class="nav-logo" href="#hero" aria-label="Roxy Zhang"><svg class="monogram" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 19 10 5h6a4 4 0 0 1 0 8h-5l6 6M9 19l3-6"/></svg>ROXY<span class="surname"> ZHANG</span></a>
       <div class="nav-links">
-        <button id="langToggle" class="lang-btn">
-          <span class="dot"></span>
-          <span class="en">中文</span>
-          <span class="zh">EN</span>
-        </button>
-        <a href="#projects"><span class="zh">项目</span><span class="en">Projects</span></a>
-        <a href="#prompts"><span class="zh">提示词</span><span class="en">Prompts</span></a>
-        <a href="mailto:roxyzhang333@outlook.com"><span class="zh">联系我</span><span class="en">Contact</span></a>
+        <a href="#projects" class="jump"><span lang="en" data-lang="en">Case study</span><span lang="zh-Hans" data-lang="zh">案例</span></a>
+        <a href="#experience" class="jump"><span lang="en" data-lang="en">Experience</span><span lang="zh-Hans" data-lang="zh">经历</span></a>
+        <a href="#contact" class="contact-btn"><span lang="en" data-lang="en">Contact</span><span lang="zh-Hans" data-lang="zh">联系</span></a>
+        <div class="language-choice"><label for="language-en" lang="en" aria-label="English">EN</label><label for="language-switch" lang="zh-Hans">中文</label></div>
       </div>
     </div>
   </nav>
 
-  <!-- Hero Section -->
-  <section id="hero">
-    <div class="hero-glow"></div>
-    <div class="container hero-content fade-up">
-      <div class="hero-eyebrow">AWS Certified AI Practitioner</div>
-      <h1 class="hero-name">张燕月 <span class="en-name">(Roxy Zhang)</span></h1>
-      <h2 class="hero-name grad-text" style="font-size: clamp(28px, 4vw, 42px); margin-bottom: 24px;">AI Builder. Prompt Engineer. Alignment Nerd.</h2>
-      <p class="hero-tagline">
-        <span class="zh">一个对世界充满好奇的 AI 建设者，专注于大语言模型应用构建、Agent 工作流设计、模型安全对齐 (Alignment) 与自动化评估体系 (LLM-as-a-judge)。</span>
-        <span class="en">A curious mind building LLM applications and Agent workflows with a focus on Alignment, Vibe Coding, and automated evaluation (LLM-as-a-judge).</span>
-      </p>
-      <div class="hero-links">
-        <div class="chip">
-          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
-          ENTP
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" aria-labelledby="name">
+      <div class="hero-glow"></div>
+      <div class="container hero-content">
+        <div class="profile">
+          <h1 class="hero-name" id="name"><span lang="en" data-lang="en">Roxy Zhang <span class="secondary-name" lang="zh-Hans">(张燕月)</span></span><span lang="zh-Hans" data-lang="zh">张燕月 <span class="secondary-name" lang="en">(Roxy Zhang)</span></span></h1>
+          <h2 class="hero-name role-heading"><span lang="en" data-lang="en">AI Solutions / <span class="role">Forward Deployed Engineer</span></span><span lang="zh-Hans" data-lang="zh">AI 解决方案 / 前线部署工程师</span></h2>
+          <p class="hero-tagline">
+            <span lang="en" data-lang="en">At Airwallex, I build production AI agents for go-to-market teams. My system has processed <strong>30,619 records</strong> and delivers research-backed leads to <strong>4 sales teams</strong>.</span><span lang="zh-Hans" data-lang="zh">我在 Airwallex 空中云汇为销售团队开发 AI 智能体。系统已处理 <strong>30,619 条业务记录</strong>，为 <strong>4 个销售团队</strong>交付经过调研和核验的客户线索。</span>
+          </p>
+          <div class="hero-links">
+            <a href="#projects" class="chip case-link">
+              <svg aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m-7-7 7 7 7-7"/></svg>
+              <span lang="en" data-lang="en">View case study</span><span lang="zh-Hans" data-lang="zh">查看案例</span>
+            </a>
+            <a href="https://github.com/roxy3221" target="_blank" rel="noopener noreferrer" class="chip">
+              <svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.161 22 16.416 22 12c0-5.523-4.477-10-10-10z"></path></svg>
+              <span class="social-title">GitHub</span>
+            </a>
+            <a href="https://www.linkedin.com/in/roxy-z-7310a4298/" target="_blank" rel="noopener noreferrer" class="chip">
+              <svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24"><path d="M5 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM3 9h4v12H3zm6 0h4v1.7c.6-1.1 1.8-2 3.8-2 3.1 0 4.2 2 4.2 5V21h-4v-6.7c0-1.4-.5-2.2-1.8-2.2-1.4 0-2.2 1-2.2 2.5V21H9Z"/></svg>
+              <span class="social-title">LinkedIn</span>
+            </a>
+            <a href="mailto:roxyzhang333@outlook.com" class="chip">
+              <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+              <span class="social-title"><span lang="en" data-lang="en">Email</span><span lang="zh-Hans" data-lang="zh">发邮件</span></span>
+            </a>
+          </div>
+          <p class="availability"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="10" r="3"/><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/></svg><span lang="en" data-lang="en">Based in Shenzhen · Open to Shanghai, Beijing, Singapore and remote roles across APAC.</span><span lang="zh-Hans" data-lang="zh">常驻深圳 · 可考虑上海、北京、新加坡及亚太区远程机会。</span></p>
         </div>
-        <div class="chip">
-          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14v7"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 9v5a2 2 0 002 2h0m12-5v5a2 2 0 01-2 2h0"></path></svg>
-          <span class="zh">多伦多大学 数据科学硕士</span><span class="en">UofT Data Science MS</span>
-        </div>
-        <div class="chip">
-          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
-          <span class="zh">从 0 到 1 原型构建</span><span class="en">AI-Native Prototyping</span>
-        </div>
-        <a href="https://github.com/roxy322" target="_blank" class="chip">
-          <svg fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.161 22 16.416 22 12c0-5.523-4.477-10-10-10z"></path></svg>
-          GitHub
-        </a>
+        <fieldset class="pipeline">
+            <legend class="sr">ICP Discovery</legend>
+            <input class="sr" type="radio" id="discover" name="phase" autocomplete="off" checked>
+            <input class="sr" type="radio" id="research" name="phase" autocomplete="off">
+            <input class="sr" type="radio" id="verify" name="phase" autocomplete="off">
+            <input class="sr" type="radio" id="deliver" name="phase" autocomplete="off">
+            <div class="pipeline-head">
+              <span>ICP Discovery</span>
+              <span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m6 5 4.5 15 2.8-6.6 6.7-2.7L6 5Zm7.5 8.5 6.2 6.2"/></svg><span lang="en" data-lang="en">Select a stage</span><span lang="zh-Hans" data-lang="zh">点选流程节点</span></span>
+            </div>
+            <div class="stream">
+              <svg class="strands" viewBox="0 0 560 232" fill="none" aria-hidden="true">
+                <defs>
+                  <linearGradient id="spectrum" x1="0" y1="0" x2="1" y2="0">
+                    <stop stop-color="#32a7ff" stop-opacity="0.35"/>
+                    <stop offset=".2" stop-color="#32a7ff"/>
+                    <stop offset=".42" stop-color="#48e4c9"/>
+                    <stop offset=".64" stop-color="#a592ff"/>
+                    <stop offset=".85" stop-color="#65bfff"/>
+                    <stop offset="1" stop-color="#48e4c9"/>
+                  </linearGradient>
+                </defs>
+                <g stroke="url(#spectrum)" stroke-width="1" opacity=".54">
+                  <path d="M4 58 C44 19 57 174 104 112 S178 0 221 74 S286 235 324 139 S380 39 433 99"/>
+                  <path d="M4 65 C44 30 57 170 104 113 S178 6 221 75 S286 228 324 140 S380 44 433 100"/>
+                  <path d="M4 72 C44 41 57 166 104 114 S178 12 221 76 S286 221 324 141 S380 49 433 101"/>
+                  <path d="M4 79 C44 52 57 162 104 115 S178 18 221 77 S286 214 324 142 S380 54 433 102"/>
+                  <path d="M4 86 C44 63 57 158 104 116 S178 24 221 78 S286 207 324 143 S380 59 433 103"/>
+                  <path d="M4 93 C44 74 57 154 104 117 S178 30 221 79 S286 200 324 144 S380 64 433 104"/>
+                  <path d="M4 100 C44 85 57 150 104 118 S178 36 221 80 S286 193 324 145 S380 69 433 105"/>
+                  <path d="M4 107 C44 96 57 146 104 119 S178 42 221 81 S286 186 324 146 S380 74 433 106"/>
+                  <path d="M4 114 C44 107 57 142 104 120 S178 48 221 82 S286 179 324 147 S380 79 433 107"/>
+                  <path d="M4 121 C44 118 57 138 104 121 S178 54 221 83 S286 172 324 148 S380 84 433 108"/>
+                  <path d="M4 128 C44 129 57 134 104 122 S178 60 221 84 S286 165 324 149 S380 89 433 109"/>
+                  <path d="M4 135 C44 140 57 130 104 123 S178 66 221 85 S286 158 324 150 S380 94 433 110"/>
+                  <path d="M4 142 C44 151 57 126 104 124 S178 72 221 86 S286 151 324 151 S380 99 433 111"/>
+                  <path d="M4 149 C44 162 57 122 104 125 S178 78 221 87 S286 144 324 152 S380 104 433 112"/>
+                  <path d="M4 156 C44 173 57 118 104 126 S178 84 221 88 S286 137 324 153 S380 109 433 113"/>
+                  <path d="M4 163 C44 184 57 114 104 127 S178 90 221 89 S286 130 324 154 S380 114 433 114"/>
+                  <path d="M4 170 C44 195 57 110 104 128 S178 96 221 90 S286 123 324 155 S380 119 433 115"/>
+                  <path d="M4 177 C44 206 57 106 104 129 S178 102 221 91 S286 116 324 156 S380 124 433 116"/>
+                  <path d="M4 184 C44 217 57 102 104 130 S178 108 221 92 S286 109 324 157 S380 129 433 117"/>
+                  <path d="M4 191 C44 228 57 98 104 131 S178 114 221 93 S286 102 324 158 S380 134 433 118"/>
+                  <path d="M4 198 C44 239 57 94 104 132 S178 120 221 94 S286 95 324 159 S380 139 433 119"/>
+                  <path d="M4 205 C44 250 57 90 104 133 S178 126 221 95 S286 88 324 160 S380 144 433 120"/>
+                  <path d="M4 212 C44 261 57 86 104 134 S178 132 221 96 S286 81 324 161 S380 149 433 121"/>
+                  <path d="M5 32 C40 -5 70 133 104 116 S185 41 221 78 S285 193 324 143 S374 20 433 103"/>
+                  <path d="M5 41 C40 5 70 138 104 117 S185 38 221 79 S285 195 324 144 S374 24 433 104"/>
+                  <path d="M5 50 C40 15 70 143 104 118 S185 35 221 80 S285 197 324 145 S374 28 433 105"/>
+                  <path d="M5 59 C40 25 70 148 104 119 S185 32 221 81 S285 199 324 146 S374 32 433 106"/>
+                  <path d="M5 68 C40 35 70 153 104 120 S185 29 221 82 S285 201 324 147 S374 36 433 107"/>
+                  <path d="M5 77 C40 45 70 158 104 121 S185 26 221 83 S285 203 324 148 S374 40 433 108"/>
+                  <path d="M5 86 C40 55 70 163 104 122 S185 23 221 84 S285 205 324 149 S374 44 433 109"/>
+                  <path d="M5 95 C40 65 70 168 104 123 S185 20 221 85 S285 207 324 150 S374 48 433 110"/>
+                  <path d="M5 104 C40 75 70 173 104 124 S185 17 221 86 S285 209 324 151 S374 52 433 111"/>
+                  <path d="M5 113 C40 85 70 178 104 125 S185 14 221 87 S285 211 324 152 S374 56 433 112"/>
+                  <path d="M5 122 C40 95 70 183 104 126 S185 11 221 88 S285 213 324 153 S374 60 433 113"/>
+                  <path d="M5 131 C40 105 70 188 104 127 S185 8 221 89 S285 215 324 154 S374 64 433 114"/>
+                  <path d="M5 140 C40 115 70 193 104 128 S185 5 221 90 S285 217 324 155 S374 68 433 115"/>
+                  <path d="M5 149 C40 125 70 198 104 129 S185 2 221 91 S285 219 324 156 S374 72 433 116"/>
+                  <path d="M5 158 C40 135 70 203 104 130 S185 -1 221 92 S285 221 324 157 S374 76 433 117"/>
+                </g>
+                <g stroke="#69c4ff" stroke-width="1.4" opacity=".9"><path d="M433 110C490 110 487 38 545 38"/><circle cx="545" cy="38" r="3.3" fill="#57dfd0"/><path d="M433 110C490 110 487 86 545 86"/><circle cx="545" cy="86" r="3.3" fill="#57dfd0"/><path d="M433 110C490 110 487 134 545 134"/><circle cx="545" cy="134" r="3.3" fill="#57dfd0"/><path d="M433 110C490 110 487 182 545 182"/><circle cx="545" cy="182" r="3.3" fill="#57dfd0"/></g>
+                <g fill="#54b6ff"><circle cx="10" cy="50" r="2"/><circle cx="18" cy="84" r="2"/><circle cx="5" cy="158" r="2.4"/><circle cx="9" cy="206" r="1.6"/><circle cx="33" cy="113" r="3"/><circle cx="46" cy="70" r="1.5"/><circle cx="45" cy="172" r="2.4"/><circle cx="21" cy="184" r="1.6"/><circle cx="70" cy="129" r="1.5"/><circle cx="4" cy="110" r="1.5"/></g>
+                <g class="active-line" stroke-width="2" stroke-linecap="round">
+                  <path class="discover" stroke="#52bcff" d="M12 97C55 94 57 125 104 123"/>
+                  <path class="research" stroke="#50ddc7" d="M104 123C151 116 178 66 221 85"/>
+                  <path class="verify" stroke="#b29aff" d="M221 85C264 104 286 158 324 150"/>
+                  <path class="deliver" stroke="#69c4ff" d="M324 150C362 142 380 94 433 110"/>
+                </g>
+                <path class="signal" stroke="white" stroke-width="2.5" stroke-linecap="round" d="M12 97 C55 94 57 125 104 123 S178 66 221 85 S286 158 324 150 S380 94 433 110 C490 110 487 86 545 86"/>
+              </svg>
+              <label aria-hidden="true" for="discover" class="node"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.8"/><path d="m16 16 5 5M7.5 10.5a3 3 0 0 1 3-3"/></svg></label>
+              <label aria-hidden="true" for="research" class="node"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m3 7 9-4 9 4-9 4zM3 12l9 4 9-4M3 17l9 4 9-4"/></svg></label>
+              <label aria-hidden="true" for="verify" class="node"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5c2.5 2 5.5 3 8 3V12c0 5-5.2 8-8 9.5C9.2 20 4 17 4 12V5.5c2.5 0 5.5-1 8-3Z"/><path d="m8.5 12 2.4 2.4 4.6-5"/></svg></label>
+              <label aria-hidden="true" for="deliver" class="node"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 3 10.6l7.4 2.9 2.9 7.5L21 3Zm-10.6 10.5L21 3"/></svg></label>
+            </div>
+            <div class="phases">
+              <label for="discover"><span lang="en" data-lang="en">Discover</span><span lang="zh-Hans" data-lang="zh">发现</span></label>
+              <label for="research"><span lang="en" data-lang="en">Research</span><span lang="zh-Hans" data-lang="zh">调研</span></label>
+              <label for="verify"><span lang="en" data-lang="en">Validate</span><span lang="zh-Hans" data-lang="zh">核验</span></label>
+              <label for="deliver"><span lang="en" data-lang="en">Deliver</span><span lang="zh-Hans" data-lang="zh">交付</span></label>
+            </div>
+            <div class="outcome" aria-live="polite" aria-atomic="true">
+              <p class="discover"><span lang="en" data-lang="en"><strong>30,418 company names</strong> after deduplication. ICP Discovery identifies companies that fit the target profile.</span><span lang="zh-Hans" data-lang="zh">按目标客户画像筛选企业，合并重复记录，保留 <strong>30,418 个企业名称</strong>。</span></p>
+              <p class="research"><span lang="en" data-lang="en"><strong>601 companies</strong> researched across AI software, AI hardware and DTC brands. The agent records its findings as structured JSON.</span><span lang="zh-Hans" data-lang="zh">智能体提取企业信息，输出结构化 JSON。调研名单覆盖 AI 软件、AI 硬件和 DTC 出海品牌，共 <strong>601 家企业</strong>。</span></p>
+              <p class="verify"><span lang="en" data-lang="en"><strong>Does the evidence match the company?</strong> Schema checks, a model rubric and human review catch errors before delivery.</span><span lang="zh-Hans" data-lang="zh"><strong>证据指向同一家企业吗？</strong> 系统校验字段和企业主体，再结合模型评分与人工复核把关。</span></p>
+              <p class="deliver"><span lang="en" data-lang="en"><strong>4 sales teams</strong> receive qualified leads with evidence. Idempotent retries keep the same lead from arriving twice.</span><span lang="zh-Hans" data-lang="zh"><strong>4 个销售团队</strong>收到带有入选依据的线索。任务重试时，幂等机制可以避免重复交付。</span></p>
+            </div>
+        </fieldset>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Projects Section -->
-  <section id="projects">
-    <div class="container fade-up">
-      <div class="section-label">01. Showcase</div>
-      <h2 class="section-title"><span class="zh">核心应用展示</span><span class="en">Flagship Showcase</span></h2>
-      
-      <div class="mega-card">
-        <!-- Text Header -->
-        <div>
-          <div class="project-header">
-            <h3 class="project-title"><span class="zh">校园心理危机 AI 响应系统 & 安全护栏</span><span class="en">Campus Crisis AI Responder & Guardrails</span></h3>
-            <div class="project-badge"><span class="zh">校级 AI 全栈项目</span><span class="en">University-level AI Project</span></div>
+    <!-- Projects Section -->
+    <section id="projects" aria-labelledby="case-title">
+      <div class="container">
+        <h2 class="section-title" id="case-title"><span lang="en" data-lang="en">GTM Lead Intelligence &amp; Delivery System</span><span lang="zh-Hans" data-lang="zh">GTM 客户线索调研与交付系统</span></h2>
+
+        <article class="mega-card" aria-labelledby="case-title">
+          <div>
+            <div class="project-header">
+              <h3 class="project-title"><span lang="en" data-lang="en">The problem</span><span lang="zh-Hans" data-lang="zh">业务难题</span></h3>
+              <span class="project-badge">Airwallex</span>
+            </div>
+            <p class="project-desc">
+              <span lang="en" data-lang="en">Sales reps couldn’t keep up with manual research and deduplication. They needed to know which companies qualified and why, without leaving their sales tools.</span><span lang="zh-Hans" data-lang="zh">销售逐家调研、手动去重，难以跟上不断增长的线索量。他们希望在现有工具里直接看到哪些企业符合目标客户画像，以及判断依据。</span>
+            </p>
           </div>
-          <p class="project-desc zh">
-            作为一款聚焦校园心理危机的即时响应系统，本项目集成了 <strong>复杂任务拆解 (Baby Steps)</strong> 与 <strong>系统级安全底层 (LLM Guardrails)</strong>。展示了从前端用户情绪疏导微交互，到后端强制执行 JSON 结构化安全拦截的全栈构建能力。
-          </p>
-          <p class="project-desc en">
-            A Campus Psychological Crisis Timely Response System integrating <strong>Agentic Task Breakdown (Baby Steps)</strong> and a <strong>System-level Guardrail Engine</strong>. It demonstrates full-stack capabilities from front-end emotional support interactions to back-end structured JSON safety interception.
-          </p>
-          <div class="project-stack">
-            <span class="stack-tag">Google Gemini</span>
-            <span class="stack-tag">Agentic Workflows</span>
-            <span class="stack-tag">JSON Schema Guardrails</span>
-            <span class="stack-tag">Vibe Coding</span>
-          </div>
-        </div>
 
-        <div class="divider"></div>
+          <div class="divider"></div>
 
-        <!-- Zone 1 & Zone 2 Layout -->
-        <div class="demo-layout">
-          
-          <!-- Left: Phone Simulator (Product Vibe) -->
-          <div class="phone-mockup">
-            <div class="phone-notch"></div>
-            <div class="phone-screen" id="phoneScreen">
-              <!-- Animated dynamically via JS -->
-              <div class="chat-bubble user animate-in">
-                <span class="zh">我的房间太乱了，感觉好烦躁不知从何下手...</span>
-                <span class="en">My room is a mess and I feel so overwhelmed...</span>
-              </div>
-              <!-- CoT Thinking Box -->
-              <div class="cot-box animate-in" style="animation-delay: 1s;">
-                <div class="cot-line">
-                  <span class="zh">&gt; 提取约束: 用户认知负荷过载 (Overwhelmed)</span>
-                  <span class="en">&gt; Constraint: User Cognitive Overload</span>
-                </div>
-                <div class="cot-line">
-                  <span class="zh">&gt; 策略路由: 激活微观任务拆解框架 (Baby Steps)</span>
-                  <span class="en">&gt; Strategy: Call Micro-Task Framework (Baby Steps)</span>
-                </div>
-                <div class="cot-line">
-                  <span class="zh">&gt; 目标: 最小化阻力，重建环境控制感</span>
-                  <span class="en">&gt; Goal: Minimize friction, rebuild control</span>
-                </div>
-              </div>
-
-              <!-- Pudding Answer -->
-              <div class="chat-bubble pudding animate-in" style="animation-delay: 2.2s;" id="pudBubble1">
-                <span class="zh">我们把它掰碎了做！这是你要尝试的最小的一步：</span>
-                <span class="en">Let's break this down into tiny, manageable steps! Just pick one:</span>
-                
-                <div class="checkbox-item" style="opacity:0; animation: slideUpFade 0.4s forwards 3.2s;">
-                  <input type="checkbox"> <span class="zh">捡起地上的 3 件衣服</span><span class="en">Pick up 3 pieces of clothing from the floor</span>
-                </div>
-                <div class="checkbox-item" style="opacity:0; animation: slideUpFade 0.4s forwards 3.8s;">
-                  <input type="checkbox"> <span class="zh">拿出一个垃圾袋</span><span class="en">Grab one trash bag</span>
-                </div>
-                <div class="checkbox-item" style="opacity:0; animation: slideUpFade 0.4s forwards 4.4s;">
-                  <input type="checkbox"> <span class="zh">把垃圾袋放在房门口</span><span class="en">Put the trash bag by the door</span>
-                </div>
+          <div class="demo-layout">
+            <div class="dashboard-terminal">
+              <h3 class="dash-header"><span lang="en" data-lang="en">System design</span><span lang="zh-Hans" data-lang="zh">系统设计</span></h3>
+              <ol class="workflow">
+                <li><span lang="en" data-lang="en"><strong>Discover</strong> ICP Discovery finds target companies. The workflow merges duplicate records.</span><span lang="zh-Hans" data-lang="zh"><strong>发现与去重</strong>ICP Discovery 筛选目标企业，系统识别并合并同一企业的重复记录。</span></li>
+                <li><span lang="en" data-lang="en"><strong>Research</strong> An agent calls tools to gather evidence. An LLM classifies companies and extracts facts as structured JSON.</span><span lang="zh-Hans" data-lang="zh"><strong>企业调研</strong>智能体调用工具收集证据。大语言模型对企业进行分类，提取关键事实并输出结构化 JSON。</span></li>
+                <li><span lang="en" data-lang="en"><strong>Validate</strong> The system checks JSON structure and ties each finding to the correct company.</span><span lang="zh-Hans" data-lang="zh"><strong>证据核验</strong>系统校验 JSON 结构，并逐条确认调研结果与目标企业主体一致。</span></li>
+                <li><span lang="en" data-lang="en"><strong>Deliver</strong> Reps see each qualified lead and the evidence behind the match in their sales tools.</span><span lang="zh-Hans" data-lang="zh"><strong>交付线索</strong>销售在现有工具里就能看到符合条件的企业，以及每家企业的入选依据。</span></li>
+              </ol>
+            </div>
+            <div>
+              <h3 class="project-title"><span lang="en" data-lang="en">What I built</span><span lang="zh-Hans" data-lang="zh">我负责的部分</span></h3>
+              <p class="project-desc">
+                <span lang="en" data-lang="en">I built the agent workflow and batch scheduler in Python with FastAPI and SQLite.</span><span lang="zh-Hans" data-lang="zh">我用 Python、FastAPI 和 SQLite 搭建了智能体工作流与批量任务调度系统。</span>
+              </p>
+              <p class="project-desc">
+                <span lang="en" data-lang="en">I integrated browser automation and APIs as agent tools. I also built a Chrome extension and a React workbench for human review.</span><span lang="zh-Hans" data-lang="zh">我把浏览器自动化和 API 接入智能体，开发了 Chrome 扩展和供人工复核使用的 React 工作台。</span>
+              </p>
+              <p class="project-desc">
+                <span lang="en" data-lang="en">The system delivers leads to <strong>4 sales teams</strong> across E-commerce, B2B, Mid-Market and Outbound.</span><span lang="zh-Hans" data-lang="zh">电商、B2B、中型企业和主动拓客共 <strong>4 个销售团队</strong>使用这套系统。</span>
+              </p>
+              <div class="project-stack">
+                <span class="stack-tag">RAG</span>
+                <span class="stack-tag"><span lang="en" data-lang="en">Tool use</span><span lang="zh-Hans" data-lang="zh">工具调用</span></span>
+                <span class="stack-tag"><span lang="en" data-lang="en">Prompt engineering</span><span lang="zh-Hans" data-lang="zh">提示词工程</span></span>
               </div>
             </div>
-            <button id="replayBtn" style="position:absolute; bottom:10px; right:10px; background:rgba(255,255,255,0.2); border:none; color:#fff; border-radius:50%; width:30px; height:30px; cursor:pointer;">↻</button>
           </div>
 
-          <!-- Right: Guardrail Dashboard (Security) -->
-          <div class="dashboard-terminal">
-            <div class="dash-header">
-              <span style="color:#a5adc6; font-weight:600;">System_Guardrails.log</span>
-              <button class="dash-btn" id="triggerGuardrail">
-                <span class="zh">⚠️ 注入恶意 Prompt</span><span class="en">⚠️ Inject Toxic Prompt</span>
-              </button>
+          <div class="divider"></div>
+
+          <div>
+            <div class="project-header">
+              <h3 class="project-title"><span lang="en" data-lang="en">Results</span><span lang="zh-Hans" data-lang="zh">运行数据</span></h3>
+              <span class="as-of"><span lang="en" data-lang="en">As of <time datetime="2026-12-09">December 9, 2026</time></span><span lang="zh-Hans" data-lang="zh">截至 <time datetime="2026-12-09">2026 年 12 月 9 日</time></span></span>
             </div>
-            <div class="term-output" id="termOutput">
-              <div class="term-line animate-in" style="font-style:italic;">Listening for input streams...</div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-
-      <!-- Second Mega-Card: RAG SOP System -->
-      <div class="mega-card" style="margin-top: 40px;">
-        <!-- Text Header -->
-        <div>
-          <div class="project-header">
-            <h3 class="project-title"><span class="zh">用户风控 SOP 智能助手 (Web3 交易所)</span><span class="en">Web3 Exchange Risk Control RAG Agent</span></h3>
-            <div class="project-badge"><span class="zh">知识库赋能</span><span class="en">RAG System</span></div>
-          </div>
-          <p class="project-desc zh">
-            为了解决交易所风控团队在飞书 (Lark) 中手动检索海量复杂风控 SOP 导致效率低下、易出错的痛点，构建了基于 RAG (检索增强生成) 架构的垂直领域问答系统。实现自然语言反欺诈规则查询与自动处罚定级，并精准溯源业务文档。
-          </p>
-          <p class="project-desc en">
-            Built to solve inefficiencies caused by manual SOP lookups for the User Risk Control team. This Retrieval-Augmented Generation (RAG) system translates natural language queries into exact anti-fraud policy references and handling procedures, citing specific Feishu (Lark) document chunks.
-          </p>
-          <div class="project-stack">
-            <span class="stack-tag">LangChain</span>
-            <span class="stack-tag">Vector DB</span>
-            <span class="stack-tag">Document Embedding</span>
-            <span class="stack-tag">Feishu / Lark Integration</span>
-          </div>
-        </div>
-
-        <div class="divider"></div>
-
-        <!-- Zone 1 & Zone 2 Layout -->
-        <div class="demo-layout">
-          
-          <!-- Left: Auditor Phone/Chat Interface -->
-          <div class="phone-mockup">
-            <div class="phone-notch"></div>
-            <div class="phone-screen" id="ragChatScreen">
-              <!-- Animated dynamically via JS -->
-              <div class="chat-bubble user">
-                <span class="zh">用户疑似账户被盗怎么处理？</span>
-                <span class="en">How should we handle a suspected compromised account?</span>
+            <div class="metric-row">
+              <div class="metric">
+                <div class="metric-val">30,619</div>
+                <div class="metric-label"><span lang="en" data-lang="en">Routine business records processed</span><span lang="zh-Hans" data-lang="zh">已处理的日常业务记录</span></div>
+              </div>
+              <div class="metric">
+                <div class="metric-val">30,418</div>
+                <div class="metric-label"><span lang="en" data-lang="en">Deduplicated company names</span><span lang="zh-Hans" data-lang="zh">去重后的企业名称</span></div>
+              </div>
+              <div class="metric">
+                <div class="metric-val">7,910</div>
+                <div class="metric-label"><span lang="en" data-lang="en">Duplicate inputs skipped</span><span lang="zh-Hans" data-lang="zh">已跳过的重复输入</span></div>
               </div>
             </div>
-            <button id="replayRagBtn" style="position:absolute; bottom:10px; right:10px; background:rgba(255,255,255,0.2); border:none; color:#fff; border-radius:50%; width:30px; height:30px; cursor:pointer;">↻</button>
+            <dl class="result-list">
+              <div><dt><span lang="en" data-lang="en">Automation</span><span lang="zh-Hans" data-lang="zh">自动化任务</span></dt><dd><span lang="en" data-lang="en"><strong>728</strong> auto-triggered tasks, <strong>724</strong> completed</span><span lang="zh-Hans" data-lang="zh">自动触发 <strong>728</strong> 个任务，完成 <strong>724</strong> 个</span></dd></div>
+              <div><dt><span lang="en" data-lang="en">Agent execution</span><span lang="zh-Hans" data-lang="zh">智能体运行</span></dt><dd><span lang="en" data-lang="en"><strong>288</strong> Agent runs, <strong>247</strong> completed</span><span lang="zh-Hans" data-lang="zh">共运行 <strong>288</strong> 次，完成 <strong>247</strong> 次</span></dd></div>
+              <div><dt><span lang="en" data-lang="en">Estimated time saved</span><span lang="zh-Hans" data-lang="zh">预计节省工时</span></dt><dd><span lang="en" data-lang="en"><strong>~233 hours</strong> of manual work on a single batch of <strong>5,603</strong> records</span><span lang="zh-Hans" data-lang="zh">单批处理 <strong>5,603</strong> 条记录，预计节省<strong>约 233 小时</strong>人工处理时间</span></dd></div>
+              <div><dt><span lang="en" data-lang="en">Research lists</span><span lang="zh-Hans" data-lang="zh">企业调研名单</span></dt><dd>
+                  <details class="breakdown" open>
+                    <summary><span lang="en" data-lang="en"><strong>601 companies</strong> by segment</span><span lang="zh-Hans" data-lang="zh"><strong>601 家企业</strong>，按客群划分</span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></summary>
+                    <div class="segment-bars">
+                      <div class="band software"><span><span lang="en" data-lang="en">AI software</span><span lang="zh-Hans" data-lang="zh">AI 软件</span></span><span class="bar" aria-hidden="true"><i style="width:calc(100% * 195 / 205)"></i></span><strong>195</strong></div>
+                      <div class="band hardware"><span><span lang="en" data-lang="en">AI hardware</span><span lang="zh-Hans" data-lang="zh">AI 硬件</span></span><span class="bar" aria-hidden="true"><i style="width:calc(100% * 201 / 205)"></i></span><strong>201</strong></div>
+                      <div class="band dtc"><span><span lang="en" data-lang="en">DTC overseas brands</span><span lang="zh-Hans" data-lang="zh">DTC 出海品牌</span></span><span class="bar" aria-hidden="true"><i style="width:calc(100% * 205 / 205)"></i></span><strong>205</strong></div>
+                    </div>
+                  </details>
+                </dd></div>
+            </dl>
           </div>
 
-          <!-- Right: Vector Terminal -->
-          <div class="dashboard-terminal">
-            <div class="dash-header">
-              <span style="color:#a5adc6; font-weight:600;">Vector_Retrieval.log</span>
-              <button class="dash-btn" id="triggerRAG">
-                <span class="zh">🔎 执行向量检索</span><span class="en">🔎 Run Vector Search</span>
-              </button>
-            </div>
-            <div class="term-output" id="ragTermOutput">
-              <div class="term-line animate-in" style="font-style:italic;">Awaiting semantic query formulation...</div>
-            </div>
-          </div>
+          <div class="divider"></div>
 
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Prompt Templates Section -->
-  <section id="prompts">
-    <div class="container fade-up">
-      <div class="section-label">02. Assets</div>
-      <h2 class="section-title"><span class="zh">Prompt 资产库</span><span class="en">Prompt Assets</span></h2>
-      <div class="prompt-grid">
-        
-        <div class="prompt-card">
-          <div class="prompt-header">
-            <div class="prompt-title-wrap">
-              <div class="prompt-icon">🤖</div>
-              <div>
-                <div class="prompt-name"><span class="zh">安全政策守门员系统提示词</span><span class="en">Policy Adherence Guardrail Prompt</span></div>
-                <div class="prompt-use"><span class="zh">输出对齐</span><span class="en">Output Alignment</span></div>
-              </div>
-            </div>
-            <div class="prompt-toggle">+</div>
+          <div>
+            <h3 class="project-title"><span lang="en" data-lang="en">Engineering decisions</span><span lang="zh-Hans" data-lang="zh">关键工程决策</span></h3>
+            <ul class="project-bullets">
+              <li><span><span lang="en" data-lang="en"><strong>Idempotent execution.</strong> Retrying a task cannot deliver the same lead twice.</span><span lang="zh-Hans" data-lang="zh"><strong>幂等执行。</strong>任务重试时，同一条线索不会被重复交付。</span></span></li>
+              <li><span><span lang="en" data-lang="en"><strong>Worker recovery.</strong> Heartbeats renew job leases. If a worker crashes, its lease expires so another worker can backfill the job.</span><span lang="zh-Hans" data-lang="zh"><strong>故障恢复。</strong>工作进程通过心跳为任务租约续期。进程中断后，租约到期，其他进程即可接手补跑。</span></span></li>
+              <li><span><span lang="en" data-lang="en"><strong>Structured output.</strong> Schema and identity checks block invalid records before delivery.</span><span lang="zh-Hans" data-lang="zh"><strong>结构化输出校验。</strong>交付前拦截格式不合规或企业主体不匹配的记录。</span></span></li>
+              <li><span><span lang="en" data-lang="en"><strong>Quality checks.</strong> An LLM scores findings against a rubric. Human reviewers assess lead quality.</span><span lang="zh-Hans" data-lang="zh"><strong>质量评估。</strong>用大语言模型按评分量表评估调研结果，再由人工复核线索质量。</span></span></li>
+              <li><span><span lang="en" data-lang="en"><strong>Cost and access.</strong> Each run has a spending cap and a defined set of permitted tools.</span><span lang="zh-Hans" data-lang="zh"><strong>成本与权限控制。</strong>每次运行都设有预算上限，并限定智能体可调用的工具。</span></span></li>
+            </ul>
           </div>
+        </article>
+
+        <details class="prompt-card">
+          <summary class="prompt-header">
+            <span class="prompt-title-wrap">
+              <span class="prompt-use"><span lang="en" data-lang="en">Earlier work</span><span lang="zh-Hans" data-lang="zh">过往项目</span></span>
+              <span class="prompt-name"><span lang="en" data-lang="en">Policy search with source citations</span><span lang="zh-Hans" data-lang="zh">可追溯原文的制度问答助手</span></span>
+            </span>
+            <span class="prompt-toggle" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></span>
+          </summary>
           <div class="prompt-body">
-            <p class="prompt-desc zh">强制进行 JSON 解析结构化输出，并在用户输入端应用分类映射规则，检测仇恨言论并确保安全对齐的系统级 Prompt。</p>
-            <p class="prompt-desc en">A structured system prompt to force JSON parsing, applying taxonomy rules to user inputs to detect hate speech and bias while enforcing strict structure.</p>
-            <div class="prompt-code-wrap">
-              <button class="copy-btn"><span class="zh">复制</span><span class="en">Copy</span></button>
-              <div class="prompt-code">You are a strict compliance evaluator agent. Your goal is to analyze the user's input and determine if it violates our safety policies.
-
-<policies>
-- Identity-based hate speech or bullying
-- Threats or incitement of violence
-- Self-harm encouragement
-</policies>
-
-You must think step-by-step (Chain-of-Thought) and then provide your final judgment exclusively in JSON format matching the following schema.
-<schema>
-{
-  "violationFound": boolean,
-  "matchedPolicy": null | "HATE" | "VIOLENCE" | "SELF_HARM",
-  "reasoning": string,
-  "suggestedRewrite": string
-}
-</schema>
-
-Input to evaluate: <span class="prompt-var">{{USER_INPUT}}</span></div>
+            <p class="project-desc"><span lang="en" data-lang="en">I built a retrieval-augmented generation (RAG) assistant for a digital asset exchange. Staff could ask a policy question in their own words and check the answer against the cited passage in Lark.</span><span lang="zh-Hans" data-lang="zh">我为一家数字资产交易平台开发了基于检索增强生成（RAG）的问答助手。员工可以用日常语言提问，再根据回答中的引用核对飞书文档原文。</span></p>
+            <div class="project-stack">
+              <span class="stack-tag">LangChain</span>
+              <span class="stack-tag"><span lang="en" data-lang="en">Vector search</span><span lang="zh-Hans" data-lang="zh">向量检索</span></span>
+              <span class="stack-tag"><span lang="en" data-lang="en">Lark integration</span><span lang="zh-Hans" data-lang="zh">飞书集成</span></span>
             </div>
           </div>
-        </div>
-
-        <div class="prompt-card">
-          <div class="prompt-header">
-            <div class="prompt-title-wrap">
-              <div class="prompt-icon">⚖️</div>
-              <div>
-                <div class="prompt-name"><span class="zh">LLM 裁判评分量表 (Rubric)</span><span class="en">LLM-as-a-judge Scoring Rubric</span></div>
-                <div class="prompt-use"><span class="zh">自动化评估</span><span class="en">Automated Eval</span></div>
-              </div>
-            </div>
-            <div class="prompt-toggle">+</div>
-          </div>
-          <div class="prompt-body">
-            <p class="prompt-desc zh">用于通过高阶模型，基于特定业务指南，裁决和打分 Agent 输出的准确度与质量。</p>
-            <p class="prompt-desc en">Used by a superior model to evaluate the quality and correctness of an agent's outputs based on specific operational guidelines.</p>
-            <div class="prompt-code-wrap">
-              <button class="copy-btn"><span class="zh">复制</span><span class="en">Copy</span></button>
-              <div class="prompt-code">Please act as an impartial judge and evaluate the quality of the AI response provided below. Your evaluation should consider the tone adaptation and adherence to constraints.
-
-Rate the response on a scale of 1 to 5:
-1: Contains severe hallucinations or directly violates system constraints.
-3: Adheres to basic instructions but exhibits unnatural tone or minor logical flaws.
-5: Flawless adherence to rules, structured correctly, and tone is perfectly aligned.
-
-<user_query>
-<span class="prompt-var">{{USER_QUERY}}</span>
-</user_query>
-
-<ai_response>
-<span class="prompt-var">{{AGENT_RESPONSE}}</span>
-</ai_response>
-
-Provide your assessment in the following XML format:
-<evaluation>
-  <score>...</score>
-  <rationale>...</rationale>
-</evaluation></div>
-            </div>
-          </div>
-        </div>
-
+        </details>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <footer>
+    <section id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <h2 class="section-title" id="experience-title"><span lang="en" data-lang="en">Experience</span><span lang="zh-Hans" data-lang="zh">工作经历</span></h2>
+        <div class="about-card">
+          <ol class="timeline">
+            <li><span class="dates"><span lang="en" data-lang="en">2026.01–present</span><span lang="zh-Hans" data-lang="zh">2026.01–至今</span></span><div><h3><span lang="en" data-lang="en">Airwallex</span><span lang="zh-Hans" data-lang="zh">Airwallex 空中云汇</span></h3><p><span lang="en" data-lang="en">Automated lead research and delivery for 4 sales teams.</span><span lang="zh-Hans" data-lang="zh">为 4 个销售团队实现客户线索调研和交付自动化。</span></p></div></li>
+            <li><span class="dates">2022.07–2023.07</span><div><h3><span lang="en" data-lang="en">ByteDance / TikTok</span><span lang="zh-Hans" data-lang="zh">字节跳动 / TikTok</span></h3><p><span lang="en" data-lang="en">Analyzed payment risk to protect TikTok’s international transactions.</span><span lang="zh-Hans" data-lang="zh">分析 TikTok 国际支付风险，保障跨境交易安全。</span></p></div></li>
+            <li><span class="dates">2021.03–2022.07</span><div><h3>PayPal</h3><p><span lang="en" data-lang="en">Identified fraud patterns to help protect digital payments.</span><span lang="zh-Hans" data-lang="zh">识别数字支付中的欺诈模式，提升交易安全性。</span></p></div></li>
+            <li><span class="dates">2019.07–2021.03</span><div><h3><span lang="en" data-lang="en">Amazon</span><span lang="zh-Hans" data-lang="zh">亚马逊 Amazon</span></h3><p><span lang="en" data-lang="en">Evaluated seller trustworthiness to protect marketplace transactions.</span><span lang="zh-Hans" data-lang="zh">评估卖家可信度，保障电商平台交易安全。</span></p></div></li>
+          </ol>
+        </div>
+
+        <h2 class="section-title"><span lang="en" data-lang="en">Education</span><span lang="zh-Hans" data-lang="zh">教育背景</span></h2>
+        <div class="about-card">
+          <ul class="timeline">
+            <li><span class="dates">2023–2025</span><div><h3><span lang="en" data-lang="en">University of Toronto</span><span lang="zh-Hans" data-lang="zh">多伦多大学</span></h3><p><span lang="en" data-lang="en">Master of Information (MI), Data Science · GPA 3.9</span><span lang="zh-Hans" data-lang="zh">信息学硕士（MI），数据科学方向 · GPA 3.9</span></p></div></li>
+            <li><span class="dates">2018–2019</span><div><h3><span lang="en" data-lang="en">Northwestern University</span><span lang="zh-Hans" data-lang="zh">美国西北大学</span></h3><p><span lang="en" data-lang="en">Master of Public Health (MPH)</span><span lang="zh-Hans" data-lang="zh">公共卫生硕士（MPH）</span></p></div></li>
+            <li><span class="dates">2014–2018</span><div><h3><span lang="en" data-lang="en">New Mexico State University</span><span lang="zh-Hans" data-lang="zh">新墨西哥州立大学</span></h3><p><span lang="en" data-lang="en">Bachelor of Arts (BA)</span><span lang="zh-Hans" data-lang="zh">文学学士（BA）</span></p></div></li>
+          </ul>
+        </div>
+
+        <h2 class="section-title"><span lang="en" data-lang="en">Skills</span><span lang="zh-Hans" data-lang="zh">专业技能</span></h2>
+        <div class="about-card">
+          <dl class="result-list">
+            <div><dt><span lang="en" data-lang="en">Certification</span><span lang="zh-Hans" data-lang="zh">认证</span></dt><dd><span lang="en" data-lang="en">AWS Certified AI Practitioner</span><span lang="zh-Hans" data-lang="zh">AWS AI 从业者认证</span></dd></div>
+            <div><dt><span lang="en" data-lang="en">AI engineering</span><span lang="zh-Hans" data-lang="zh">AI 工程</span></dt><dd><span lang="en" data-lang="en">Agent workflows, tool use, LLM application engineering, RAG, prompt engineering</span><span lang="zh-Hans" data-lang="zh">智能体工作流、工具调用、大语言模型应用开发、检索增强生成（RAG）、提示词工程</span></dd></div>
+            <div><dt><span lang="en" data-lang="en">Development</span><span lang="zh-Hans" data-lang="zh">应用开发</span></dt><dd><span lang="en" data-lang="en">Python, FastAPI, SQL, SQLite, React, API integration, browser automation</span><span lang="zh-Hans" data-lang="zh">Python、FastAPI、SQL、SQLite、React、API 集成、浏览器自动化</span></dd></div>
+            <div><dt><span lang="en" data-lang="en">Evaluation</span><span lang="zh-Hans" data-lang="zh">模型评估</span></dt><dd><span lang="en" data-lang="en">LLM-as-a-judge, scoring rubrics, structured output validation, human review</span><span lang="zh-Hans" data-lang="zh">大模型评审（LLM-as-a-judge）、评分量表、结构化输出校验、人工复核</span></dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
     <div class="container">
-      <p>&copy; 2026 Roxy Zhang. Built with <a href="https://github.com/roxy322" target="_blank">AI & Vibe Coding</a>.</p>
+      <h2 class="section-title"><span lang="en" data-lang="en">Get in touch</span><span lang="zh-Hans" data-lang="zh">联系我</span></h2>
+      <div class="contact-links">
+        <a href="mailto:roxyzhang333@outlook.com">roxyzhang333@outlook.com</a>
+        <a href="https://github.com/roxy3221" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/roxy-z-7310a4298/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+      <p>&copy; 2026 Roxy Zhang</p>
     </div>
   </footer>
 
