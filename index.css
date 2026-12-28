@@ -73,6 +73,28 @@ nav {
 }
 .nav-links a:hover, .nav-links a.active { color: var(--text); }
 
+/* Language selection */
+#language-switch {
+  min-width: 46px; min-height: 32px; padding: 4px 9px;
+  font: 600 13px/1.4 'Inter', system-ui, sans-serif;
+  color: var(--teal); background: var(--glass);
+  border: 1px solid rgba(46,196,182,0.35); border-radius: 99px;
+  cursor: pointer; transition: var(--transition);
+}
+#language-switch:hover { background: rgba(46,196,182,0.12); border-color: var(--teal); }
+html:lang(zh) body {
+  font-family: 'Inter', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+  line-break: strict;
+}
+html:lang(zh) :is(.hero-name, .project-title, .section-title) {
+  letter-spacing: 0; line-height: 1.3;
+}
+html:lang(zh) .dashboard-terminal { line-height: 1.8; }
+html:lang(zh) .workflow { line-height: 1.8; }
+html:lang(zh) .stack-tag { font-family: inherit; font-size: 12px; }
+html:lang(zh) .project-desc { line-height: 1.85; }
+html:lang(zh) .hero-tagline { text-wrap: pretty; }
+
 /* ─── Hero ────────────────────────────────────────── */
 #hero {
   min-height: 100vh; min-height: 100svh;
@@ -329,21 +351,28 @@ footer a:hover { color: var(--teal); }
   .contact-links a:first-child { width: 100%; }
 }
 @media (max-width: 520px) {
+  html:lang(zh) .grad-text { font-size: clamp(21px, 6.6vw, 28px); }
   .hero-links { display: grid; grid-template-columns: max-content max-content; justify-items: start; }
   .chip { justify-content: center; width: 100%; }
 }
-@media (max-width: 410px) {
+@media (max-width: 460px) {
   .nav-logo { font-size: 13px; }
   .nav-links { gap: 10px; }
   .nav-links a { font-size: 12px; }
   .nav-links .contact-btn { padding: 7px 0; background: none; border: 0; }
   .contact-btn::before { display: none; }
+}
+@media (max-width: 410px) {
   .mega-card, .about-card { padding: 18px; }
   .dashboard-terminal { padding: 16px; }
+}
+@media (max-width: 385px) {
+  html:lang(en) .nav-logo .surname { display: none; }
 }
 @media (max-width: 355px) {
   .nav-inner { padding: 0 10px; }
   .nav-links { gap: 8px; }
+  #language-switch { min-width: 42px; padding-inline: 6px; }
   .nav-logo { font-size: 12px; }
   .hero-name .secondary-name { font-size: 0.52em; }
   .hero-eyebrow { font-size: 11px; letter-spacing: 1px; }
@@ -353,7 +382,8 @@ footer a:hover { color: var(--teal); }
 @media (max-width: 319px) {
   .hero-links { display: flex; }
   .chip { width: auto; }
-  .nav-inner { justify-content: center; gap: 10px; }
+  .nav-inner { justify-content: center; gap: 6px; }
+  .nav-links { justify-content: center; }
   html { scroll-padding-top: 102px; }
 }
 @media (prefers-reduced-motion: reduce) {
