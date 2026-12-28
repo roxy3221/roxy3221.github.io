@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Roxy Zhang | AI Solutions / Forward Deployed Engineer</title>
-  <meta name="description" content="Roxy Zhang builds production AI agents at Airwallex. Explore the design, evaluation and delivery of a lead research system serving 4 sales teams.">
+  <title data-zh="张燕月 Roxy Zhang | AI 解决方案 / 前线部署工程师">Roxy Zhang | AI Solutions / Forward Deployed Engineer</title>
+  <meta name="description" data-zh="张燕月在 Airwallex 空中云汇开发面向销售团队的 AI 智能体。了解服务 4 个销售团队的客户线索调研与交付系统，以及架构设计、质量评估和运行数据。" content="Roxy Zhang builds production AI agents at Airwallex. Explore the design, evaluation and delivery of a lead research system serving 4 sales teams.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
@@ -15,11 +15,12 @@
   <!-- Navigation -->
   <nav aria-label="Main">
     <div class="nav-inner">
-      <a class="nav-logo" href="#hero">ROXY ZHANG</a>
+      <a class="nav-logo" href="#hero" aria-label="Roxy Zhang">ROXY<span class="surname"> ZHANG</span></a>
       <div class="nav-links">
-        <a href="#projects">Case study</a>
-        <a href="#experience">Experience</a>
-        <a href="#contact" class="contact-btn">Contact</a>
+        <a href="#projects"><span data-lang="en">Case study</span><span data-lang="zh" hidden>案例</span></a>
+        <a href="#experience"><span data-lang="en">Experience</span><span data-lang="zh" hidden>经历</span></a>
+        <a href="#contact" class="contact-btn"><span data-lang="en">Contact</span><span data-lang="zh" hidden>联系</span></a>
+        <button id="language-switch" type="button" lang="zh-Hans" aria-label="切换到中文" hidden>中文</button>
       </div>
     </div>
   </nav>
@@ -29,16 +30,16 @@
     <section id="hero" aria-labelledby="name">
       <div class="hero-glow"></div>
       <div class="container hero-content fade-up">
-        <div class="hero-eyebrow">AWS Certified AI Practitioner</div>
-        <h1 class="hero-name" id="name">Roxy Zhang <span class="secondary-name" lang="zh-Hans">(张燕月)</span></h1>
-        <h2 class="hero-name grad-text">AI Solutions / Forward Deployed Engineer</h2>
+        <div class="hero-eyebrow"><span data-lang="en">AWS Certified AI Practitioner</span><span data-lang="zh" hidden>AWS AI 从业者认证</span></div>
+        <h1 class="hero-name" id="name"><span data-lang="en">Roxy Zhang <span class="secondary-name" lang="zh-Hans">(张燕月)</span></span><span data-lang="zh" hidden>张燕月 <span class="secondary-name" lang="en">(Roxy Zhang)</span></span></h1>
+        <h2 class="hero-name grad-text"><span data-lang="en">AI Solutions / Forward Deployed Engineer</span><span data-lang="zh" hidden>AI 解决方案 / 前线部署工程师</span></h2>
         <p class="hero-tagline">
-          At Airwallex, I build production AI agents for go-to-market teams. My system has processed <strong>30,619 records</strong> and delivers research-backed leads to <strong>4 sales teams</strong>.
+          <span data-lang="en">At Airwallex, I build production AI agents for go-to-market teams. My system has processed <strong>30,619 records</strong> and delivers research-backed leads to <strong>4 sales teams</strong>.</span><span data-lang="zh" hidden>我在 Airwallex 空中云汇为销售团队开发 AI 智能体。系统已处理 <strong>30,619 条业务记录</strong>，为 <strong>4 个销售团队</strong>交付经过调研和核验的客户线索。</span>
         </p>
         <div class="hero-links">
           <a href="#projects" class="chip">
             <svg aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m-7-7 7 7 7-7"/></svg>
-            View case study
+            <span data-lang="en">View case study</span><span data-lang="zh" hidden>查看案例</span>
           </a>
           <a href="https://github.com/roxy3221" target="_blank" rel="noopener noreferrer" class="chip">
             <svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.161 22 16.416 22 12c0-5.523-4.477-10-10-10z"></path></svg>
@@ -50,27 +51,27 @@
           </a>
           <a href="mailto:roxyzhang333@outlook.com" class="chip">
             <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
-            Email
+            <span data-lang="en">Email</span><span data-lang="zh" hidden>发邮件</span>
           </a>
         </div>
-        <p class="availability">Based in Shenzhen · Open to Shanghai, Beijing, Singapore and remote roles across APAC.</p>
+        <p class="availability"><span data-lang="en">Based in Shenzhen · Open to Shanghai, Beijing, Singapore and remote roles across APAC.</span><span data-lang="zh" hidden>常驻深圳 · 可考虑上海、北京、新加坡及亚太区远程机会。</span></p>
       </div>
     </section>
 
     <!-- Projects Section -->
     <section id="projects" aria-labelledby="case-title">
       <div class="container fade-up">
-        <div class="section-label">01. Featured case study</div>
-        <h2 class="section-title" id="case-title">GTM Lead Intelligence &amp; Delivery System</h2>
+        <div class="section-label"><span data-lang="en">01. Featured case study</span><span data-lang="zh" hidden>01. 核心案例</span></div>
+        <h2 class="section-title" id="case-title"><span data-lang="en">GTM Lead Intelligence &amp; Delivery System</span><span data-lang="zh" hidden>GTM 客户线索调研与交付系统</span></h2>
 
         <article class="mega-card" aria-labelledby="case-title">
           <div>
             <div class="project-header">
-              <h3 class="project-title">The problem</h3>
+              <h3 class="project-title"><span data-lang="en">The problem</span><span data-lang="zh" hidden>业务难题</span></h3>
               <span class="project-badge">Airwallex</span>
             </div>
             <p class="project-desc">
-              Sales reps couldn’t keep up with manual research and deduplication. They needed to know which companies qualified and why, without leaving their sales tools.
+              <span data-lang="en">Sales reps couldn’t keep up with manual research and deduplication. They needed to know which companies qualified and why, without leaving their sales tools.</span><span data-lang="zh" hidden>销售逐家调研、手动去重，难以跟上不断增长的线索量。他们希望在现有工具里直接看到哪些企业符合目标客户画像，以及判断依据。</span>
             </p>
           </div>
 
@@ -78,29 +79,29 @@
 
           <div class="demo-layout">
             <div class="dashboard-terminal">
-              <h3 class="dash-header">System design</h3>
+              <h3 class="dash-header"><span data-lang="en">System design</span><span data-lang="zh" hidden>系统设计</span></h3>
               <ol class="workflow">
-                <li><strong>Discover</strong> ICP Discovery finds target companies. The workflow merges duplicate records.</li>
-                <li><strong>Research</strong> An agent calls tools to gather evidence. An LLM classifies companies and extracts facts as structured JSON.</li>
-                <li><strong>Validate</strong> The system checks JSON structure and ties each finding to the correct company.</li>
-                <li><strong>Deliver</strong> Reps see each qualified lead and the evidence behind the match in their sales tools.</li>
+                <li><span data-lang="en"><strong>Discover</strong> ICP Discovery finds target companies. The workflow merges duplicate records.</span><span data-lang="zh" hidden><strong>发现与去重</strong>ICP Discovery 筛选目标企业，系统识别并合并同一企业的重复记录。</span></li>
+                <li><span data-lang="en"><strong>Research</strong> An agent calls tools to gather evidence. An LLM classifies companies and extracts facts as structured JSON.</span><span data-lang="zh" hidden><strong>企业调研</strong>智能体调用工具收集证据。大语言模型对企业进行分类，提取关键事实并输出结构化 JSON。</span></li>
+                <li><span data-lang="en"><strong>Validate</strong> The system checks JSON structure and ties each finding to the correct company.</span><span data-lang="zh" hidden><strong>证据核验</strong>系统校验 JSON 结构，并逐条确认调研结果与目标企业主体一致。</span></li>
+                <li><span data-lang="en"><strong>Deliver</strong> Reps see each qualified lead and the evidence behind the match in their sales tools.</span><span data-lang="zh" hidden><strong>交付线索</strong>销售在现有工具里就能看到符合条件的企业，以及每家企业的入选依据。</span></li>
               </ol>
             </div>
             <div>
-              <h3 class="project-title">What I built</h3>
+              <h3 class="project-title"><span data-lang="en">What I built</span><span data-lang="zh" hidden>我负责的部分</span></h3>
               <p class="project-desc">
-                I built the agent workflow and batch scheduler in Python with FastAPI and SQLite.
+                <span data-lang="en">I built the agent workflow and batch scheduler in Python with FastAPI and SQLite.</span><span data-lang="zh" hidden>我用 Python、FastAPI 和 SQLite 搭建了智能体工作流与批量任务调度系统。</span>
               </p>
               <p class="project-desc">
-                I integrated browser automation and APIs as agent tools. I also built a Chrome extension and a React workbench for human review.
+                <span data-lang="en">I integrated browser automation and APIs as agent tools. I also built a Chrome extension and a React workbench for human review.</span><span data-lang="zh" hidden>我把浏览器自动化和 API 接入智能体，开发了 Chrome 扩展和供人工复核使用的 React 工作台。</span>
               </p>
               <p class="project-desc">
-                The system delivers leads to <strong>4 sales teams</strong> across E-commerce, B2B, Mid-Market and Outbound.
+                <span data-lang="en">The system delivers leads to <strong>4 sales teams</strong> across E-commerce, B2B, Mid-Market and Outbound.</span><span data-lang="zh" hidden>电商、B2B、中型企业和主动拓客共 <strong>4 个销售团队</strong>使用这套系统。</span>
               </p>
               <div class="project-stack">
                 <span class="stack-tag">RAG</span>
-                <span class="stack-tag">Tool use</span>
-                <span class="stack-tag">Prompt engineering</span>
+                <span class="stack-tag"><span data-lang="en">Tool use</span><span data-lang="zh" hidden>工具调用</span></span>
+                <span class="stack-tag"><span data-lang="en">Prompt engineering</span><span data-lang="zh" hidden>提示词工程</span></span>
               </div>
             </div>
           </div>
@@ -109,41 +110,41 @@
 
           <div>
             <div class="project-header">
-              <h3 class="project-title">Results</h3>
-              <span class="as-of">As of <time datetime="2026-12-09">December 9, 2026</time></span>
+              <h3 class="project-title"><span data-lang="en">Results</span><span data-lang="zh" hidden>运行数据</span></h3>
+              <span class="as-of"><span data-lang="en">As of <time datetime="2026-12-09">December 9, 2026</time></span><span data-lang="zh" hidden>截至 <time datetime="2026-12-09">2026 年 12 月 9 日</time></span></span>
             </div>
             <div class="metric-row">
               <div class="metric">
                 <div class="metric-val">30,619</div>
-                <div class="metric-label">Routine business records processed</div>
+                <div class="metric-label"><span data-lang="en">Routine business records processed</span><span data-lang="zh" hidden>已处理的日常业务记录</span></div>
               </div>
               <div class="metric">
                 <div class="metric-val">30,418</div>
-                <div class="metric-label">Deduplicated company names</div>
+                <div class="metric-label"><span data-lang="en">Deduplicated company names</span><span data-lang="zh" hidden>去重后的企业名称</span></div>
               </div>
               <div class="metric">
                 <div class="metric-val">7,910</div>
-                <div class="metric-label">Duplicate inputs skipped</div>
+                <div class="metric-label"><span data-lang="en">Duplicate inputs skipped</span><span data-lang="zh" hidden>已跳过的重复输入</span></div>
               </div>
             </div>
             <dl class="result-list">
-              <div><dt>Automation</dt><dd><strong>728</strong> auto-triggered tasks, <strong>724</strong> completed</dd></div>
-              <div><dt>Agent execution</dt><dd><strong>288</strong> Agent runs, <strong>247</strong> completed</dd></div>
-              <div><dt>Estimated time saved</dt><dd><strong>~233 hours</strong> of manual work on a single batch of <strong>5,603</strong> records</dd></div>
-              <div><dt>Research lists</dt><dd><strong>601 companies</strong> across AI software (195), AI hardware (201) and DTC overseas brands (205)</dd></div>
+              <div><dt><span data-lang="en">Automation</span><span data-lang="zh" hidden>自动化任务</span></dt><dd><span data-lang="en"><strong>728</strong> auto-triggered tasks, <strong>724</strong> completed</span><span data-lang="zh" hidden>自动触发 <strong>728</strong> 个任务，完成 <strong>724</strong> 个</span></dd></div>
+              <div><dt><span data-lang="en">Agent execution</span><span data-lang="zh" hidden>智能体运行</span></dt><dd><span data-lang="en"><strong>288</strong> Agent runs, <strong>247</strong> completed</span><span data-lang="zh" hidden>共运行 <strong>288</strong> 次，完成 <strong>247</strong> 次</span></dd></div>
+              <div><dt><span data-lang="en">Estimated time saved</span><span data-lang="zh" hidden>预计节省工时</span></dt><dd><span data-lang="en"><strong>~233 hours</strong> of manual work on a single batch of <strong>5,603</strong> records</span><span data-lang="zh" hidden>单批处理 <strong>5,603</strong> 条记录，预计节省<strong>约 233 小时</strong>人工处理时间</span></dd></div>
+              <div><dt><span data-lang="en">Research lists</span><span data-lang="zh" hidden>企业调研名单</span></dt><dd><span data-lang="en"><strong>601 companies</strong> across AI software (195), AI hardware (201) and DTC overseas brands (205)</span><span data-lang="zh" hidden>共 <strong>601 家企业</strong>，涵盖 AI 软件 195 家、AI 硬件 201 家、DTC 出海品牌 205 家</span></dd></div>
             </dl>
           </div>
 
           <div class="divider"></div>
 
           <div>
-            <h3 class="project-title">Engineering decisions</h3>
+            <h3 class="project-title"><span data-lang="en">Engineering decisions</span><span data-lang="zh" hidden>关键工程决策</span></h3>
             <ul class="project-bullets">
-              <li><span><strong>Idempotent execution.</strong> Retrying a task cannot deliver the same lead twice.</span></li>
-              <li><span><strong>Worker recovery.</strong> Heartbeats renew job leases. If a worker crashes, its lease expires so another worker can backfill the job.</span></li>
-              <li><span><strong>Structured output.</strong> Schema and identity checks block invalid records before delivery.</span></li>
-              <li><span><strong>Quality checks.</strong> An LLM scores findings against a rubric. Human reviewers assess lead quality.</span></li>
-              <li><span><strong>Cost and access.</strong> Each run has a spending cap and a defined set of permitted tools.</span></li>
+              <li><span><span data-lang="en"><strong>Idempotent execution.</strong> Retrying a task cannot deliver the same lead twice.</span><span data-lang="zh" hidden><strong>幂等执行。</strong>任务重试时，同一条线索不会被重复交付。</span></span></li>
+              <li><span><span data-lang="en"><strong>Worker recovery.</strong> Heartbeats renew job leases. If a worker crashes, its lease expires so another worker can backfill the job.</span><span data-lang="zh" hidden><strong>故障恢复。</strong>工作进程通过心跳为任务租约续期。进程中断后，租约到期，其他进程即可接手补跑。</span></span></li>
+              <li><span><span data-lang="en"><strong>Structured output.</strong> Schema and identity checks block invalid records before delivery.</span><span data-lang="zh" hidden><strong>结构化输出校验。</strong>交付前拦截格式不合规或企业主体不匹配的记录。</span></span></li>
+              <li><span><span data-lang="en"><strong>Quality checks.</strong> An LLM scores findings against a rubric. Human reviewers assess lead quality.</span><span data-lang="zh" hidden><strong>质量评估。</strong>用大语言模型按评分量表评估调研结果，再由人工复核线索质量。</span></span></li>
+              <li><span><span data-lang="en"><strong>Cost and access.</strong> Each run has a spending cap and a defined set of permitted tools.</span><span data-lang="zh" hidden><strong>成本与权限控制。</strong>每次运行都设有预算上限，并限定智能体可调用的工具。</span></span></li>
             </ul>
           </div>
         </article>
@@ -151,17 +152,17 @@
         <details class="prompt-card">
           <summary class="prompt-header">
             <span class="prompt-title-wrap">
-              <span class="prompt-use">Earlier work</span>
-              <span class="prompt-name">Policy search with source citations</span>
+              <span class="prompt-use"><span data-lang="en">Earlier work</span><span data-lang="zh" hidden>过往项目</span></span>
+              <span class="prompt-name"><span data-lang="en">Policy search with source citations</span><span data-lang="zh" hidden>可追溯原文的制度问答助手</span></span>
             </span>
             <span class="prompt-toggle" aria-hidden="true">+</span>
           </summary>
           <div class="prompt-body">
-            <p class="project-desc">I built a retrieval-augmented generation (RAG) assistant for a digital asset exchange. Staff could ask a policy question in their own words and check the answer against the cited passage in Lark.</p>
+            <p class="project-desc"><span data-lang="en">I built a retrieval-augmented generation (RAG) assistant for a digital asset exchange. Staff could ask a policy question in their own words and check the answer against the cited passage in Lark.</span><span data-lang="zh" hidden>我为一家数字资产交易平台开发了基于检索增强生成（RAG）的问答助手。员工可以用日常语言提问，再根据回答中的引用核对飞书文档原文。</span></p>
             <div class="project-stack">
               <span class="stack-tag">LangChain</span>
-              <span class="stack-tag">Vector search</span>
-              <span class="stack-tag">Lark integration</span>
+              <span class="stack-tag"><span data-lang="en">Vector search</span><span data-lang="zh" hidden>向量检索</span></span>
+              <span class="stack-tag"><span data-lang="en">Lark integration</span><span data-lang="zh" hidden>飞书集成</span></span>
             </div>
           </div>
         </details>
@@ -170,32 +171,32 @@
 
     <section id="experience" aria-labelledby="experience-title">
       <div class="container fade-up">
-        <div class="section-label">02. Background</div>
-        <h2 class="section-title" id="experience-title">Experience</h2>
+        <div class="section-label"><span data-lang="en">02. Background</span><span data-lang="zh" hidden>02. 个人背景</span></div>
+        <h2 class="section-title" id="experience-title"><span data-lang="en">Experience</span><span data-lang="zh" hidden>工作经历</span></h2>
         <div class="about-card">
           <ol class="timeline">
-            <li><span class="dates">2026.01–present</span><div><h3>Airwallex</h3><p>Automated lead research and delivery for 4 sales teams.</p></div></li>
-            <li><span class="dates">2022.07–2023.07</span><div><h3>ByteDance / TikTok</h3><p>Analyzed payment risk to protect TikTok’s international transactions.</p></div></li>
-            <li><span class="dates">2021.03–2022.07</span><div><h3>PayPal</h3><p>Identified fraud patterns to help protect digital payments.</p></div></li>
-            <li><span class="dates">2019.07–2021.03</span><div><h3>Amazon</h3><p>Evaluated seller trustworthiness to protect marketplace transactions.</p></div></li>
+            <li><span class="dates"><span data-lang="en">2026.01–present</span><span data-lang="zh" hidden>2026.01–至今</span></span><div><h3><span data-lang="en">Airwallex</span><span data-lang="zh" hidden>Airwallex 空中云汇</span></h3><p><span data-lang="en">Automated lead research and delivery for 4 sales teams.</span><span data-lang="zh" hidden>为 4 个销售团队实现客户线索调研和交付自动化。</span></p></div></li>
+            <li><span class="dates">2022.07–2023.07</span><div><h3><span data-lang="en">ByteDance / TikTok</span><span data-lang="zh" hidden>字节跳动 / TikTok</span></h3><p><span data-lang="en">Analyzed payment risk to protect TikTok’s international transactions.</span><span data-lang="zh" hidden>分析 TikTok 国际支付风险，保障跨境交易安全。</span></p></div></li>
+            <li><span class="dates">2021.03–2022.07</span><div><h3>PayPal</h3><p><span data-lang="en">Identified fraud patterns to help protect digital payments.</span><span data-lang="zh" hidden>识别数字支付中的欺诈模式，提升交易安全性。</span></p></div></li>
+            <li><span class="dates">2019.07–2021.03</span><div><h3><span data-lang="en">Amazon</span><span data-lang="zh" hidden>亚马逊 Amazon</span></h3><p><span data-lang="en">Evaluated seller trustworthiness to protect marketplace transactions.</span><span data-lang="zh" hidden>评估卖家可信度，保障电商平台交易安全。</span></p></div></li>
           </ol>
         </div>
 
-        <h2 class="section-title">Education</h2>
+        <h2 class="section-title"><span data-lang="en">Education</span><span data-lang="zh" hidden>教育背景</span></h2>
         <div class="about-card">
           <ul class="timeline">
-            <li><span class="dates">2023–2025</span><div><h3>University of Toronto</h3><p>Master of Information (MI), Data Science · GPA 3.9</p></div></li>
-            <li><span class="dates">2018–2019</span><div><h3>Northwestern University</h3><p>Master of Public Health (MPH)</p></div></li>
-            <li><span class="dates">2014–2018</span><div><h3>New Mexico State University</h3><p>Bachelor of Arts (BA)</p></div></li>
+            <li><span class="dates">2023–2025</span><div><h3><span data-lang="en">University of Toronto</span><span data-lang="zh" hidden>多伦多大学</span></h3><p><span data-lang="en">Master of Information (MI), Data Science · GPA 3.9</span><span data-lang="zh" hidden>信息学硕士（MI），数据科学方向 · GPA 3.9</span></p></div></li>
+            <li><span class="dates">2018–2019</span><div><h3><span data-lang="en">Northwestern University</span><span data-lang="zh" hidden>美国西北大学</span></h3><p><span data-lang="en">Master of Public Health (MPH)</span><span data-lang="zh" hidden>公共卫生硕士（MPH）</span></p></div></li>
+            <li><span class="dates">2014–2018</span><div><h3><span data-lang="en">New Mexico State University</span><span data-lang="zh" hidden>新墨西哥州立大学</span></h3><p><span data-lang="en">Bachelor of Arts (BA)</span><span data-lang="zh" hidden>文学学士（BA）</span></p></div></li>
           </ul>
         </div>
 
-        <h2 class="section-title">Skills</h2>
+        <h2 class="section-title"><span data-lang="en">Skills</span><span data-lang="zh" hidden>专业技能</span></h2>
         <div class="about-card">
           <dl class="result-list">
-            <div><dt>AI engineering</dt><dd>Agent workflows, tool use, LLM application engineering, RAG, prompt engineering</dd></div>
-            <div><dt>Development</dt><dd>Python, FastAPI, SQL, SQLite, React, API integration, browser automation</dd></div>
-            <div><dt>Evaluation</dt><dd>LLM-as-a-judge, scoring rubrics, structured output validation, human review</dd></div>
+            <div><dt><span data-lang="en">AI engineering</span><span data-lang="zh" hidden>AI 工程</span></dt><dd><span data-lang="en">Agent workflows, tool use, LLM application engineering, RAG, prompt engineering</span><span data-lang="zh" hidden>智能体工作流、工具调用、大语言模型应用开发、检索增强生成（RAG）、提示词工程</span></dd></div>
+            <div><dt><span data-lang="en">Development</span><span data-lang="zh" hidden>应用开发</span></dt><dd><span data-lang="en">Python, FastAPI, SQL, SQLite, React, API integration, browser automation</span><span data-lang="zh" hidden>Python、FastAPI、SQL、SQLite、React、API 集成、浏览器自动化</span></dd></div>
+            <div><dt><span data-lang="en">Evaluation</span><span data-lang="zh" hidden>模型评估</span></dt><dd><span data-lang="en">LLM-as-a-judge, scoring rubrics, structured output validation, human review</span><span data-lang="zh" hidden>大模型评审（LLM-as-a-judge）、评分量表、结构化输出校验、人工复核</span></dd></div>
           </dl>
         </div>
       </div>
@@ -204,8 +205,8 @@
 
   <footer id="contact">
     <div class="container">
-      <div class="section-label">03. Contact</div>
-      <h2 class="section-title">Get in touch</h2>
+      <div class="section-label"><span data-lang="en">03. Contact</span><span data-lang="zh" hidden>03. 联系方式</span></div>
+      <h2 class="section-title"><span data-lang="en">Get in touch</span><span data-lang="zh" hidden>联系我</span></h2>
       <div class="contact-links">
         <a href="mailto:roxyzhang333@outlook.com">roxyzhang333@outlook.com</a>
         <a href="https://github.com/roxy3221" target="_blank" rel="noopener noreferrer">GitHub</a>
